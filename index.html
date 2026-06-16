@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-variant": "#e0e3e5",
+                "surface-bright": "#f7f9fb",
+                "on-surface-variant": "#404944",
+                "on-primary-fixed-variant": "#0b513d",
+                "secondary-fixed": "#d8e3fb",
+                "on-error": "#ffffff",
+                "on-secondary-fixed": "#111c2d",
+                "inverse-primary": "#95d3ba",
+                "tertiary": "#1f2f43",
+                "inverse-surface": "#2d3133",
+                "inverse-on-surface": "#eff1f3",
+                "on-primary": "#ffffff",
+                "background": "#f7f9fb",
+                "surface-container-low": "#f2f4f6",
+                "on-tertiary": "#ffffff",
+                "on-secondary": "#ffffff",
+                "on-background": "#191c1e",
+                "error-container": "#ffdad6",
+                "secondary": "#545f73",
+                "surface-container": "#eceef0",
+                "tertiary-fixed": "#d3e4fe",
+                "primary-fixed": "#b0f0d6",
+                "surface": "#f7f9fb",
+                "on-secondary-fixed-variant": "#3c475a",
+                "secondary-fixed-dim": "#bcc7de",
+                "on-primary-container": "#80bea6",
+                "on-tertiary-fixed": "#0b1c30",
+                "tertiary-fixed-dim": "#b7c8e1",
+                "tertiary-container": "#35455a",
+                "error": "#ba1a1a",
+                "on-secondary-container": "#586377",
+                "surface-container-lowest": "#ffffff",
+                "primary-container": "#064e3b",
+                "on-surface": "#191c1e",
+                "on-tertiary-container": "#a2b2cb",
+                "surface-dim": "#d8dadc",
+                "surface-tint": "#2b6954",
+                "primary": "#003527",
+                "secondary-container": "#d5e0f8",
+                "on-tertiary-fixed-variant": "#38485d",
+                "on-primary-fixed": "#002117",
+                "outline": "#707974",
+                "on-error-container": "#93000a",
+                "surface-container-highest": "#e0e3e5",
+                "primary-fixed-dim": "#95d3ba",
+                "outline-variant": "#bfc9c3",
+                "surface-container-high": "#e6e8ea"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.75rem",
+                "lg": "1rem",
+                "xl": "1.25rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Inter", "sans-serif"],
+                "body": ["Inter", "sans-serif"],
+                "label": ["Inter", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-emerald-950 dark:bg-slate-950 flex flex-col h-full py-6 px-4 shadow-xl z-50">
+<div class="mb-10 px-2 flex items-center gap-3">
+<div class="w-10 h-10 bg-emerald-500 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">recycling</span>
+</div>
+<div>
+<h1 class="text-xl font-bold tracking-tighter text-white">CicloBase</h1>
+<p class="text-[10px] text-emerald-400/80 font-medium tracking-widest uppercase">Industrial Waste Admin</p>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<!-- Dashboard (Active) -->
+<a class="bg-emerald-900 text-emerald-50 font-semibold border-l-4 border-emerald-400 flex items-center gap-3 px-3 py-3 rounded-r-lg transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] text-sm font-medium tracking-tight">Dashboard</span>
+</a>
+<!-- My Listings -->
+<a class="text-emerald-200/70 hover:bg-emerald-900/50 hover:text-white flex items-center gap-3 px-3 py-3 rounded-lg transition-colors active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<span class="font-['Inter'] text-sm font-medium tracking-tight">My Listings</span>
+</a>
+<!-- Find Material -->
+<a class="text-emerald-200/70 hover:bg-emerald-900/50 hover:text-white flex items-center gap-3 px-3 py-3 rounded-lg transition-colors active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="recycling">recycling</span>
+<span class="font-['Inter'] text-sm font-medium tracking-tight">Find Material</span>
+</a>
+<!-- Messages -->
+<a class="text-emerald-200/70 hover:bg-emerald-900/50 hover:text-white flex items-center gap-3 px-3 py-3 rounded-lg transition-colors active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-['Inter'] text-sm font-medium tracking-tight">Messages</span>
+</a>
+<!-- Compliance -->
+<a class="text-emerald-200/70 hover:bg-emerald-900/50 hover:text-white flex items-center gap-3 px-3 py-3 rounded-lg transition-colors active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+<span class="font-['Inter'] text-sm font-medium tracking-tight">Compliance</span>
+</a>
+<!-- ESG Impact -->
+<a class="text-emerald-200/70 hover:bg-emerald-900/50 hover:text-white flex items-center gap-3 px-3 py-3 rounded-lg transition-colors active:scale-95 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="eco">eco</span>
+<span class="font-['Inter'] text-sm font-medium tracking-tight">ESG Impact</span>
+</a>
+</nav>
+<div class="mt-auto border-t border-emerald-900/50 pt-6 px-2">
+<button class="w-full bg-emerald-500 hover:bg-emerald-400 text-emerald-950 font-bold py-3 px-4 rounded-lg flex items-center justify-center gap-2 transition-all active:scale-95">
+<span class="material-symbols-outlined text-xl">add_circle</span>
+<span class="text-sm">Publicar Listing</span>
+</button>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-md flex justify-between items-center px-8 z-40 border-b border-slate-200/50 dark:border-slate-800/50">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative w-96">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg">search</span>
+<input class="w-full bg-white dark:bg-slate-800 border-none rounded-lg pl-10 pr-4 py-2 text-sm focus:ring-2 focus:ring-emerald-500/20 transition-all outline-none" placeholder="Buscar listings, materiales o transacciones..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<button class="p-2 text-slate-500 hover:text-emerald-600 transition-colors relative active:opacity-80">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-emerald-500 rounded-full border-2 border-slate-50"></span>
+</button>
+<button class="p-2 text-slate-500 hover:text-emerald-600 transition-colors active:opacity-80">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+<div class="h-8 w-px bg-slate-200 dark:bg-slate-800"></div>
+<div class="flex items-center gap-3">
+<div class="text-right">
+<p class="text-sm font-semibold text-emerald-900 dark:text-emerald-100 leading-none">Admin User</p>
+<p class="text-[10px] text-slate-500 uppercase tracking-tighter">Chief Steward</p>
+</div>
+<img alt="User Profile Avatar" class="w-10 h-10 rounded-lg object-cover ring-2 ring-emerald-500/20" data-alt="Professional portrait of a male business executive in a dark suit with a neutral gray background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA5ppujEPEwDmRAyJNWmbOiU3-27Vt7VXz1vW3A6KC2Bpju3dA_VT_Kq0wSt8zO-Dw6e97MQtrwqEEr8TYu9R7QbDFQy6dbOeoBWhf2Iyu4G-q4b1hPHeF0Gb1wuuql_-Ti2aK114sefEPaVKyb7Wj5aYaJyXn5DyTgna2F_hq_1DGdDAoU9K5JTEBC1NyRuO_xC_RflbDdAd2tzVem4rjcLVGjd32bxBst0uV-Sf33VqrI0u2-oueWXhTiNLI6gyIjiwPGo0Qmw"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-64 pt-24 px-8 pb-12">
+<!-- Welcome Hero -->
+<section class="mb-10">
+<div class="bg-primary text-white p-8 rounded-xl shadow-xl overflow-hidden relative group">
+<div class="relative z-10">
+<span class="inline-block px-3 py-1 bg-emerald-500/20 backdrop-blur-md rounded-full text-emerald-300 text-[10px] font-bold uppercase tracking-widest mb-4">Panel de Control</span>
+<h2 class="text-4xl font-extrabold tracking-tight mb-2">Bienvenido, CicloBase Admin</h2>
+<p class="text-emerald-100/70 max-w-xl font-light">Monitorea el flujo de residuos industriales y gestiona el impacto ambiental de tu red operativa en tiempo real.</p>
+</div>
+<!-- Abstract visual element -->
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none group-hover:opacity-20 transition-opacity">
+<div class="absolute right-[-10%] top-[-20%] w-[400px] h-[400px] bg-gradient-to-br from-emerald-400 to-transparent rounded-full blur-[80px]"></div>
+<div class="absolute right-[10%] bottom-[-10%] w-[300px] h-[300px] bg-gradient-to-tl from-emerald-600 to-transparent rounded-full blur-[60px]"></div>
+</div>
+<button class="mt-8 bg-emerald-500 hover:bg-emerald-400 text-primary font-bold px-6 py-3 rounded-lg flex items-center gap-2 transition-all active:scale-95 shadow-lg shadow-emerald-950/40">
+<span class="material-symbols-outlined">add_box</span>
+                    Publicar nuevo residuo
+                </button>
+</div>
+</section>
+<!-- Metric Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+<!-- Metric 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-transparent hover:border-emerald-500/10 transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-emerald-50 rounded-lg">
+<span class="material-symbols-outlined text-emerald-700">inventory_2</span>
+</div>
+<span class="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">+12%</span>
+</div>
+<h3 class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest mb-1">Listings Activos</h3>
+<p class="text-3xl font-extrabold text-on-surface tracking-tighter">1,284</p>
+<div class="mt-4 h-1 w-full bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-emerald-500 w-[75%]"></div>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-transparent hover:border-emerald-500/10 transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-blue-50 rounded-lg">
+<span class="material-symbols-outlined text-blue-700">handshake</span>
+</div>
+<span class="text-[10px] font-bold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">+8%</span>
+</div>
+<h3 class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest mb-1">Transacciones Realizadas</h3>
+<p class="text-3xl font-extrabold text-on-surface tracking-tighter">452</p>
+<div class="mt-4 h-1 w-full bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-blue-500 w-[60%]"></div>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-transparent hover:border-emerald-500/10 transition-all">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-amber-50 rounded-lg">
+<span class="material-symbols-outlined text-amber-700">weight</span>
+</div>
+<span class="text-[10px] font-bold text-amber-600 bg-amber-50 px-2 py-0.5 rounded-full">+18.5%</span>
+</div>
+<h3 class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest mb-1">Toneladas Gestionadas</h3>
+<p class="text-3xl font-extrabold text-on-surface tracking-tighter">12.4k</p>
+<div class="mt-4 h-1 w-full bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-amber-500 w-[85%]"></div>
+</div>
+</div>
+<!-- Metric 4 -->
+<div class="bg-primary-container p-6 rounded-xl shadow-sm border border-transparent hover:shadow-emerald-900/20 transition-all group">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-emerald-900/50 rounded-lg">
+<span class="material-symbols-outlined text-emerald-400">cloud_done</span>
+</div>
+<span class="text-[10px] font-bold text-emerald-300 bg-emerald-900 px-2 py-0.5 rounded-full">Meta 92%</span>
+</div>
+<h3 class="text-[10px] font-bold text-emerald-300/70 uppercase tracking-widest mb-1">Impacto CO2 Evitado</h3>
+<p class="text-3xl font-extrabold text-white tracking-tighter">3,850 T</p>
+<div class="mt-4 flex gap-1 items-end h-8">
+<div class="w-2 bg-emerald-400 h-[40%] rounded-sm"></div>
+<div class="w-2 bg-emerald-400 h-[60%] rounded-sm"></div>
+<div class="w-2 bg-emerald-400 h-[55%] rounded-sm"></div>
+<div class="w-2 bg-emerald-400 h-[80%] rounded-sm"></div>
+<div class="w-2 bg-emerald-400 h-[95%] rounded-sm"></div>
+</div>
+</div>
+</section>
+<!-- Asymmetric Layout Section -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Últimos Listings (Wide Column) -->
+<div class="lg:col-span-2 space-y-6">
+<div class="flex justify-between items-center mb-2">
+<h3 class="text-xl font-bold text-emerald-950">Últimos Listings</h3>
+<button class="text-emerald-700 text-xs font-bold hover:underline">Ver todos</button>
+</div>
+<div class="space-y-4">
+<!-- Listing Item 1 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-6 group hover:shadow-md transition-all">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Steel Scrap" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close-up of recycled industrial steel scraps and twisted metal pipes in a junkyard with bright daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxPQnsQOfXcjIKnS2PC_yd4lXLOjaAWyW7MnFeHFZEL2IuckBaZ4A-xam6b-aQrMN3exBf4ltSkVmlzx7u-zzm3fgAUxo9e16VC7ZCB3Q4xEDUFg2lL5kGUSHExFMh8EiG035bbxLy3gsUT3YCR0rIN4oWGQ2lDBOn_B8vR3DSr4N4FEfv255RXYdCZ0xvQjA_DQrr7pRZ8zI-CyqPEt63H7q4gx3ddB6Zb61WIwSV3m9KBI6eiFhPl7GKP8dOiob_SGRVzMvSzQ"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 bg-emerald-50 text-emerald-700 text-[10px] font-bold rounded">METAL</span>
+<span class="text-[10px] text-slate-400">• Hace 2 horas</span>
+</div>
+<h4 class="font-bold text-on-surface">Chatarra de Acero Inoxidable - Grado 304</h4>
+<p class="text-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                                Planta Industrial Querétaro
+                            </p>
+</div>
+<div class="text-right flex-shrink-0">
+<p class="text-lg font-extrabold text-emerald-900 tracking-tight">15.5 T</p>
+<span class="text-[10px] font-bold bg-emerald-100 text-emerald-700 px-2 py-1 rounded-full uppercase">Disponible</span>
+</div>
+</div>
+<!-- Listing Item 2 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-6 group hover:shadow-md transition-all">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Polymer Waste" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Colorful plastic pellets used for industrial recycling stored in a large transparent container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX4hiOQMuwLz72ds9HZeWUUuzgCRHrX_teH5jsQ-SNJ0YrCQWeLXNU-FfSFqS__JPVYzjNEX6XgY6JC3pjCoaqv4DZnVZHNa8BG-grcCu5mtabQ5EYFy1qqAsisglbXcMJBVKIevchkzxZXcWknzgrEkMZm8Ze29Pql7PT5MnwT9rkl0B1kzVX_D7ksJJmmtUTFQepV1-msW1rsAXK34uyQblPX-vAZnKh2cgwZbWKAPx3fRqCKo_kR1Wt7LCxQp2uYzfwKCiN2g"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 bg-blue-50 text-blue-700 text-[10px] font-bold rounded">POLÍMEROS</span>
+<span class="text-[10px] text-slate-400">• Hace 5 horas</span>
+</div>
+<h4 class="font-bold text-on-surface">Polietileno de Alta Densidad (HDPE)</h4>
+<p class="text-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                                Centro Logístico CDMX
+                            </p>
+</div>
+<div class="text-right flex-shrink-0">
+<p class="text-lg font-extrabold text-emerald-900 tracking-tight">4.2 T</p>
+<span class="text-[10px] font-bold bg-blue-100 text-blue-700 px-2 py-1 rounded-full uppercase">Reservado</span>
+</div>
+</div>
+<!-- Listing Item 3 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-6 group hover:shadow-md transition-all">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Cardboard Bales" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Pressed rectangular bales of recycled cardboard stacked in a neat row inside an industrial warehouse" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAFIoRNif0XX34lc7qLrewPfhIPjf22J7IVhhN0RF99Uc7jx1Z2OBBQlrB9U7Th6i_r8KapOHidp7_KuNJkNoJCLyoUw1obDLNPu0cELnFE01_mcDAkR4stwBkmQZgOjpvcCDrevPXwhmcs0G-5nMPiXzG9v86CMhabPDSGlwbVMUi53XbmtVD3xuL_aY_dy8A3Zf2mq06jd4xs7SquZW-nQvARzK0RdWjFLnCjLGEBCCgwj57SoYOsoYk4K7FaHopTXa1XRr__g"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 bg-amber-50 text-amber-700 text-[10px] font-bold rounded">CELULOSA</span>
+<span class="text-[10px] text-slate-400">• Hace 12 horas</span>
+</div>
+<h4 class="font-bold text-on-surface">Cartón Corrugado de Desecho (OCC)</h4>
+<p class="text-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                                Zona Industrial Toluca
+                            </p>
+</div>
+<div class="text-right flex-shrink-0">
+<p class="text-lg font-extrabold text-emerald-900 tracking-tight">28.0 T</p>
+<span class="text-[10px] font-bold bg-emerald-100 text-emerald-700 px-2 py-1 rounded-full uppercase">Disponible</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Actividad Reciente (Narrow Column) -->
+<div class="space-y-6">
+<div class="flex justify-between items-center mb-2">
+<h3 class="text-xl font-bold text-emerald-950">Actividad Reciente</h3>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer">more_horiz</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border border-slate-200/50">
+<div class="space-y-8 relative">
+<!-- Timeline Line -->
+<div class="absolute left-3 top-2 bottom-2 w-0.5 bg-slate-200"></div>
+<!-- Activity 1 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-0 w-6 h-6 bg-emerald-500 rounded-full border-4 border-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-white" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<p class="text-xs text-slate-500 mb-1">Hoy, 10:45 AM</p>
+<p class="text-sm font-medium text-on-surface">Transacción completada: <span class="font-bold">EcoSteel S.A.</span> adquirió 20T de Aluminio.</p>
+</div>
+<!-- Activity 2 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-0 w-6 h-6 bg-blue-500 rounded-full border-4 border-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-white" style="font-variation-settings: 'FILL' 1;">mail</span>
+</div>
+<p class="text-xs text-slate-500 mb-1">Hoy, 09:12 AM</p>
+<p class="text-sm font-medium text-on-surface">Nuevo mensaje de <span class="font-bold">ReciclaTodo Mx</span> sobre el listing #882.</p>
+</div>
+<!-- Activity 3 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-0 w-6 h-6 bg-amber-500 rounded-full border-4 border-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-white" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<p class="text-xs text-slate-500 mb-1">Ayer, 06:30 PM</p>
+<p class="text-sm font-medium text-on-surface">Certificado de cumplimiento expirando para <span class="font-bold">Plásticos Peninsulares</span>.</p>
+</div>
+<!-- Activity 4 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-0 w-6 h-6 bg-primary rounded-full border-4 border-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-white" style="font-variation-settings: 'FILL' 1;">add</span>
+</div>
+<p class="text-xs text-slate-500 mb-1">Ayer, 04:15 PM</p>
+<p class="text-sm font-medium text-on-surface">Se publicó un nuevo listing: <span class="font-bold">Madera Tratada (Pino)</span> - 10T.</p>
+</div>
+</div>
+<button class="w-full mt-8 py-2 border border-emerald-500/20 text-emerald-700 text-xs font-bold rounded-lg hover:bg-emerald-50 transition-colors">
+                        Ver historial completo
+                    </button>
+</div>
+<!-- Small ESG Card -->
+<div class="bg-gradient-to-br from-emerald-900 to-emerald-950 p-6 rounded-xl text-white relative overflow-hidden">
+<span class="material-symbols-outlined absolute -bottom-4 -right-4 text-7xl text-emerald-800/30 rotate-12">eco</span>
+<h4 class="text-lg font-bold mb-2">Tu Impacto ESG</h4>
+<p class="text-xs text-emerald-100/70 mb-4 leading-relaxed">Has ayudado a desviar el 84% de los residuos proyectados este trimestre.</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full border-4 border-emerald-500 border-t-transparent animate-pulse flex items-center justify-center">
+<span class="text-[10px] font-bold">84%</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400">Eficiencia Circular</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>
